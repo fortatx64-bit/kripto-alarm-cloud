@@ -3,7 +3,7 @@
     "alerted": false,
     "failures": 0,
     "last_error": "",
-    "last_ok_epoch": 1798314111
+    "last_ok_epoch": 1798325996
   },
   "levels": {
     "BTC:buy:70000": "trigger",
